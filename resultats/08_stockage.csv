@@ -1,0 +1,8 @@
+﻿dataset;chemin;taille_octets;taille_mio;espace_hdfs_mio;nombre_fichiers_donnees;nombre_dossiers;petits_fichiers_moins_1_mio;taille_moyenne_kio
+Janvier CSV;/tmp_bench/validation_avancee/janvier_csv;116158340;110.7772;221.5545;8;1;0;14179.48
+Janvier Parquet;/tmp_bench/validation_avancee/janvier_parquet;3035609;2.895;5.79;8;1;8;370.56
+Janvier partitionne par date;/tmp_bench/validation_avancee/janvier_partitionne;2320167;2.2127;4.4254;248;32;248;9.14
+Trajets propres - partition date;/propre/taxis_trajets;10045875;9.5805;19.161;176;92;176;55.74
+Grille zone heure;/propre/grille_zone_heure;2495918;2.3803;4.7606;364;92;364;6.7
+Predictions MLlib;/propre/predictions_test;479840;0.4576;0.9152;64;17;64;7.32
+7 jours - surpartitionnement date et zone;/tmp_bench/trop_partitions;1385133;1.321;2.6419;2426;1553;2426;0.56
