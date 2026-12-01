@@ -1,0 +1,34 @@
+{
+    "mode": "panne",
+    "statut": "SUCCESS",
+    "application_id": "app-20261201233152-0009",
+    "spark_master": "spark://spark-master:7077",
+    "spark_version": "4.2.0",
+    "debut_fit_utc": "2026-12-01T23:34:02.604609+00:00",
+    "fin_fit_utc": "2026-12-01T23:36:50.486155+00:00",
+    "duree_fit_s": 167.9107,
+    "duree_totale_s": 313.806,
+    "train": 334536,
+    "validation": 94680,
+    "test": 100992,
+    "nombre_predictions": 100992,
+    "hyperparametres": {
+        "numTrees": 20,
+        "maxDepth": 6,
+        "seed": 42
+    },
+    "features": [
+        "zone_id",
+        "heure_jour",
+        "jour_semaine",
+        "est_weekend",
+        "lag_1h",
+        "lag_2h",
+        "lag_24h",
+        "lag_168h"
+    ],
+    "mae_validation": 4.346698,
+    "mae_test_rf": 4.344297,
+    "mae_test_naive_moy": 5.785581,
+    "mae_test_naive_24h": 5.822352
+}
