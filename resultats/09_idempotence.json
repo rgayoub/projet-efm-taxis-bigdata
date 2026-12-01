@@ -1,0 +1,478 @@
+{
+    "date_execution_utc": "2026-12-01T22:47:17.958138+00:00",
+    "test": "Idempotence HDFS et MongoDB",
+    "perimetre": [
+        "02_nettoyage_grille.py",
+        "05_vers_mongodb_et_tests.py"
+    ],
+    "comparaisons_effectuees": 33,
+    "comparaisons_reussies": 33,
+    "comparaisons_echouees": 0,
+    "statut": "PASS",
+    "comparaisons": [
+        {
+            "indicateur": "trajets_propres",
+            "avant": 9381928,
+            "apres": 9381928,
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "cases_demande_zero",
+            "avant": 337545,
+            "apres": 337545,
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "nombre_predictions",
+            "avant": 100992,
+            "apres": 100992,
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "documents_mongodb",
+            "avant": 100992,
+            "apres": 100992,
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "mae_predictions_stockees",
+            "avant": 4.3445,
+            "apres": 4.3445,
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "nombre_controles",
+            "avant": 22,
+            "apres": 22,
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "controles_reussis",
+            "avant": 22,
+            "apres": 22,
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "controles_echoues",
+            "avant": 0,
+            "apres": 0,
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Liste des controles",
+            "avant": [
+                "Agregat zone 79 - 2024-01-15 08:00:00",
+                "Cles de prediction dupliquees",
+                "Cles metier MongoDB dupliquees",
+                "Cles zone-heure dupliquees",
+                "Combinaisons zone-heure inattendues",
+                "Combinaisons zone-heure manquantes",
+                "Conservation des observations HDFS vers MongoDB",
+                "Conservation du nombre de trajets",
+                "Demandes negatives",
+                "Lignes contenant des valeurs nulles",
+                "Nombre d'heures distinctes",
+                "Nombre de documents MongoDB rf_v1",
+                "Nombre de lignes de la grille",
+                "Nombre de predictions",
+                "Nombre de trajets propres",
+                "Nombre de zones distinctes",
+                "Predictions contenant des valeurs nulles",
+                "Predictions hors periode de test",
+                "Predictions negatives ou NaN",
+                "Trajets avec zone invalide",
+                "Trajets contenant des valeurs nulles",
+                "Zones invalides dans la grille"
+            ],
+            "apres": [
+                "Agregat zone 79 - 2024-01-15 08:00:00",
+                "Cles de prediction dupliquees",
+                "Cles metier MongoDB dupliquees",
+                "Cles zone-heure dupliquees",
+                "Combinaisons zone-heure inattendues",
+                "Combinaisons zone-heure manquantes",
+                "Conservation des observations HDFS vers MongoDB",
+                "Conservation du nombre de trajets",
+                "Demandes negatives",
+                "Lignes contenant des valeurs nulles",
+                "Nombre d'heures distinctes",
+                "Nombre de documents MongoDB rf_v1",
+                "Nombre de lignes de la grille",
+                "Nombre de predictions",
+                "Nombre de trajets propres",
+                "Nombre de zones distinctes",
+                "Predictions contenant des valeurs nulles",
+                "Predictions hors periode de test",
+                "Predictions negatives ou NaN",
+                "Trajets avec zone invalide",
+                "Trajets contenant des valeurs nulles",
+                "Zones invalides dans la grille"
+            ],
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Agregat zone 79 - 2024-01-15 08:00:00",
+            "avant": {
+                "controle": "Agregat zone 79 - 2024-01-15 08:00:00",
+                "obtenu": 12,
+                "attendu": 12,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Agregat zone 79 - 2024-01-15 08:00:00",
+                "obtenu": 12,
+                "attendu": 12,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Cles de prediction dupliquees",
+            "avant": {
+                "controle": "Cles de prediction dupliquees",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Cles de prediction dupliquees",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Cles metier MongoDB dupliquees",
+            "avant": {
+                "controle": "Cles metier MongoDB dupliquees",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Cles metier MongoDB dupliquees",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Cles zone-heure dupliquees",
+            "avant": {
+                "controle": "Cles zone-heure dupliquees",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Cles zone-heure dupliquees",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Combinaisons zone-heure inattendues",
+            "avant": {
+                "controle": "Combinaisons zone-heure inattendues",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Combinaisons zone-heure inattendues",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Combinaisons zone-heure manquantes",
+            "avant": {
+                "controle": "Combinaisons zone-heure manquantes",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Combinaisons zone-heure manquantes",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Conservation des observations HDFS vers MongoDB",
+            "avant": {
+                "controle": "Conservation des observations HDFS vers MongoDB",
+                "obtenu": 1784224,
+                "attendu": 1784224,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Conservation des observations HDFS vers MongoDB",
+                "obtenu": 1784224,
+                "attendu": 1784224,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Conservation du nombre de trajets",
+            "avant": {
+                "controle": "Conservation du nombre de trajets",
+                "obtenu": 9381928,
+                "attendu": 9381928,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Conservation du nombre de trajets",
+                "obtenu": 9381928,
+                "attendu": 9381928,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Demandes negatives",
+            "avant": {
+                "controle": "Demandes negatives",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Demandes negatives",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Lignes contenant des valeurs nulles",
+            "avant": {
+                "controle": "Lignes contenant des valeurs nulles",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Lignes contenant des valeurs nulles",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Nombre d'heures distinctes",
+            "avant": {
+                "controle": "Nombre d'heures distinctes",
+                "obtenu": 2184,
+                "attendu": 2184,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Nombre d'heures distinctes",
+                "obtenu": 2184,
+                "attendu": 2184,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Nombre de documents MongoDB rf_v1",
+            "avant": {
+                "controle": "Nombre de documents MongoDB rf_v1",
+                "obtenu": 100992,
+                "attendu": 100992,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Nombre de documents MongoDB rf_v1",
+                "obtenu": 100992,
+                "attendu": 100992,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Nombre de lignes de la grille",
+            "avant": {
+                "controle": "Nombre de lignes de la grille",
+                "obtenu": 574392,
+                "attendu": 574392,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Nombre de lignes de la grille",
+                "obtenu": 574392,
+                "attendu": 574392,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Nombre de predictions",
+            "avant": {
+                "controle": "Nombre de predictions",
+                "obtenu": 100992,
+                "attendu": 100992,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Nombre de predictions",
+                "obtenu": 100992,
+                "attendu": 100992,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Nombre de trajets propres",
+            "avant": {
+                "controle": "Nombre de trajets propres",
+                "obtenu": 9381928,
+                "attendu": 9381928,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Nombre de trajets propres",
+                "obtenu": 9381928,
+                "attendu": 9381928,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Nombre de zones distinctes",
+            "avant": {
+                "controle": "Nombre de zones distinctes",
+                "obtenu": 263,
+                "attendu": 263,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Nombre de zones distinctes",
+                "obtenu": 263,
+                "attendu": 263,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Predictions contenant des valeurs nulles",
+            "avant": {
+                "controle": "Predictions contenant des valeurs nulles",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Predictions contenant des valeurs nulles",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Predictions hors periode de test",
+            "avant": {
+                "controle": "Predictions hors periode de test",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Predictions hors periode de test",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Predictions negatives ou NaN",
+            "avant": {
+                "controle": "Predictions negatives ou NaN",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Predictions negatives ou NaN",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Trajets avec zone invalide",
+            "avant": {
+                "controle": "Trajets avec zone invalide",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Trajets avec zone invalide",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Trajets contenant des valeurs nulles",
+            "avant": {
+                "controle": "Trajets contenant des valeurs nulles",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Trajets contenant des valeurs nulles",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Zones invalides dans la grille",
+            "avant": {
+                "controle": "Zones invalides dans la grille",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "apres": {
+                "controle": "Zones invalides dans la grille",
+                "obtenu": 0,
+                "attendu": 0,
+                "statut": "PASS"
+            },
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Absence d'echecs avant reexecution",
+            "avant": 0,
+            "apres": 0,
+            "statut": "PASS"
+        },
+        {
+            "indicateur": "Absence d'echecs apres reexecution",
+            "avant": 0,
+            "apres": 0,
+            "statut": "PASS"
+        }
+    ]
+}

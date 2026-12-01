@@ -1,0 +1,146 @@
+{
+    "projet": "NYC Taxi Demand",
+    "nombre_controles": 22,
+    "controles_reussis": 22,
+    "controles_echoues": 0,
+    "trajets_propres": 9381928,
+    "cases_demande_zero": 337545,
+    "nombre_predictions": 100992,
+    "documents_mongodb": 100992,
+    "mae_predictions_stockees": 4.3445,
+    "duree_secondes": 257.41,
+    "controles": [
+        {
+            "controle": "Nombre de trajets propres",
+            "obtenu": 9381928,
+            "attendu": 9381928,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Trajets contenant des valeurs nulles",
+            "obtenu": 0,
+            "attendu": 0,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Trajets avec zone invalide",
+            "obtenu": 0,
+            "attendu": 0,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Nombre de lignes de la grille",
+            "obtenu": 574392,
+            "attendu": 574392,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Nombre de zones distinctes",
+            "obtenu": 263,
+            "attendu": 263,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Nombre d'heures distinctes",
+            "obtenu": 2184,
+            "attendu": 2184,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Cles zone-heure dupliquees",
+            "obtenu": 0,
+            "attendu": 0,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Lignes contenant des valeurs nulles",
+            "obtenu": 0,
+            "attendu": 0,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Demandes negatives",
+            "obtenu": 0,
+            "attendu": 0,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Zones invalides dans la grille",
+            "obtenu": 0,
+            "attendu": 0,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Combinaisons zone-heure manquantes",
+            "obtenu": 0,
+            "attendu": 0,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Combinaisons zone-heure inattendues",
+            "obtenu": 0,
+            "attendu": 0,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Conservation du nombre de trajets",
+            "obtenu": 9381928,
+            "attendu": 9381928,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Agregat zone 79 - 2024-01-15 08:00:00",
+            "obtenu": 12,
+            "attendu": 12,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Nombre de predictions",
+            "obtenu": 100992,
+            "attendu": 100992,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Cles de prediction dupliquees",
+            "obtenu": 0,
+            "attendu": 0,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Predictions contenant des valeurs nulles",
+            "obtenu": 0,
+            "attendu": 0,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Predictions negatives ou NaN",
+            "obtenu": 0,
+            "attendu": 0,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Predictions hors periode de test",
+            "obtenu": 0,
+            "attendu": 0,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Nombre de documents MongoDB rf_v1",
+            "obtenu": 100992,
+            "attendu": 100992,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Cles metier MongoDB dupliquees",
+            "obtenu": 0,
+            "attendu": 0,
+            "statut": "PASS"
+        },
+        {
+            "controle": "Conservation des observations HDFS vers MongoDB",
+            "obtenu": 1784224,
+            "attendu": 1784224,
+            "statut": "PASS"
+        }
+    ]
+}
