@@ -1,0 +1,52 @@
+﻿{
+    "projet":  "Sujet 04 - NYC Taxi Demand",
+    "run_id":  "20261201_235853",
+    "mode":  "validation",
+    "statut":  "SUCCESS",
+    "debut":  "2026-12-01T23:58:53.1397894+00:00",
+    "fin":  "2026-12-02T00:03:12.6736921+00:00",
+    "duree_totale_s":  259.54,
+    "erreur":  null,
+    "etapes":  [
+                   {
+                       "etape":  "Verification environnement",
+                       "statut":  "SUCCESS",
+                       "duree_s":  1.63
+                   },
+                   {
+                       "etape":  "Demarrage cluster",
+                       "statut":  "SUCCESS",
+                       "duree_s":  5.25
+                   },
+                   {
+                       "etape":  "Disponibilite HDFS",
+                       "statut":  "SUCCESS",
+                       "duree_s":  14.67
+                   },
+                   {
+                       "etape":  "Disponibilite Spark",
+                       "statut":  "SUCCESS",
+                       "duree_s":  0.8
+                   },
+                   {
+                       "etape":  "Disponibilite Jupyter",
+                       "statut":  "SUCCESS",
+                       "duree_s":  0.21
+                   },
+                   {
+                       "etape":  "Disponibilite MongoDB",
+                       "statut":  "SUCCESS",
+                       "duree_s":  3.58
+                   },
+                   {
+                       "etape":  "Verification des donnees existantes",
+                       "statut":  "SUCCESS",
+                       "duree_s":  15.36
+                   },
+                   {
+                       "etape":  "07 - Validation qualite",
+                       "statut":  "SUCCESS",
+                       "duree_s":  217.55
+                   }
+               ]
+}

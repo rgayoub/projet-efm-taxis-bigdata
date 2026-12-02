@@ -1,0 +1,171 @@
+﻿{
+    "timestamp":  "2026-12-02T00:26:54.038015",
+    "spark":  {
+                  "status":  "healthy",
+                  "master":  "spark://spark-master:7077",
+                  "master_state":  "ALIVE",
+                  "alive_workers":  2,
+                  "expected_workers":  2,
+                  "total_cores":  4,
+                  "used_cores":  0,
+                  "total_memory_mb":  2048,
+                  "used_memory_mb":  0,
+                  "active_applications":  0,
+                  "completed_applications":  11,
+                  "workers":  [
+                                  {
+                                      "id":  "worker-20261201220002-172.20.0.8-46407",
+                                      "host":  "172.20.0.8",
+                                      "state":  "ALIVE",
+                                      "cores":  2,
+                                      "cores_used":  0,
+                                      "cores_free":  2,
+                                      "memory_mb":  1024,
+                                      "memory_used_mb":  0,
+                                      "memory_free_mb":  1024
+                                  },
+                                  {
+                                      "id":  "worker-20261201234102-172.20.0.10-40369",
+                                      "host":  "172.20.0.10",
+                                      "state":  "ALIVE",
+                                      "cores":  2,
+                                      "cores_used":  0,
+                                      "cores_free":  2,
+                                      "memory_mb":  1024,
+                                      "memory_used_mb":  0,
+                                      "memory_free_mb":  1024
+                                  }
+                              ],
+                  "applications":  [
+                                       {
+                                           "id":  "app-20261201221347-0000",
+                                           "name":  "Sujet04-Validation-Qualite",
+                                           "state":  "FINISHED",
+                                           "cores":  4,
+                                           "duration_seconds":  181.75
+                                       },
+                                       {
+                                           "id":  "app-20261201221927-0001",
+                                           "name":  "PySparkShell",
+                                           "state":  "FINISHED",
+                                           "cores":  4,
+                                           "duration_seconds":  188.55
+                                       },
+                                       {
+                                           "id":  "app-20261201222648-0002",
+                                           "name":  "Sujet04-Benchmarks-Avances",
+                                           "state":  "FINISHED",
+                                           "cores":  4,
+                                           "duration_seconds":  233.23
+                                       },
+                                       {
+                                           "id":  "app-20261201223302-0003",
+                                           "name":  "Sujet04-Nettoyage-Grille",
+                                           "state":  "FINISHED",
+                                           "cores":  4,
+                                           "duration_seconds":  174.76
+                                       },
+                                       {
+                                           "id":  "app-20261201223920-0004",
+                                           "name":  "Sujet04-Vers-MongoDB",
+                                           "state":  "FINISHED",
+                                           "cores":  4,
+                                           "duration_seconds":  60.64
+                                       },
+                                       {
+                                           "id":  "app-20261201224120-0005",
+                                           "name":  "Sujet04-Validation-Qualite",
+                                           "state":  "FINISHED",
+                                           "cores":  4,
+                                           "duration_seconds":  273.56
+                                       },
+                                       {
+                                           "id":  "app-20261201225246-0006",
+                                           "name":  "Sujet04-Test-Panne-normal",
+                                           "state":  "FINISHED",
+                                           "cores":  4,
+                                           "duration_seconds":  350.12
+                                       },
+                                       {
+                                           "id":  "app-20261201230250-0007",
+                                           "name":  "Sujet04-Test-Panne-normal",
+                                           "state":  "FINISHED",
+                                           "cores":  4,
+                                           "duration_seconds":  392.83
+                                       },
+                                       {
+                                           "id":  "app-20261201231800-0008",
+                                           "name":  "Sujet04-Test-Panne-panne",
+                                           "state":  "FINISHED",
+                                           "cores":  4,
+                                           "duration_seconds":  309.62
+                                       },
+                                       {
+                                           "id":  "app-20261201233152-0009",
+                                           "name":  "Sujet04-Test-Panne-panne",
+                                           "state":  "FINISHED",
+                                           "cores":  2,
+                                           "duration_seconds":  332.87
+                                       },
+                                       {
+                                           "id":  "app-20261201235952-0010",
+                                           "name":  "Sujet04-Validation-Qualite",
+                                           "state":  "FINISHED",
+                                           "cores":  4,
+                                           "duration_seconds":  193.38
+                                       }
+                                   ]
+              },
+    "hdfs":  {
+                 "status":  "healthy",
+                 "version":  "3.5.0",
+                 "live_datanodes":  3,
+                 "dead_datanodes":  0,
+                 "expected_datanodes":  3,
+                 "total_blocks":  3322,
+                 "missing_blocks":  0,
+                 "replicated_block_copies":  6644,
+                 "capacity_bytes":  3243303530496,
+                 "used_bytes":  880214016,
+                 "remaining_bytes":  2996672368640,
+                 "nodes":  [
+                               {
+                                   "name":  "datanode2:9866",
+                                   "status":  "In Service",
+                                   "blocks":  2310,
+                                   "used_bytes":  287830016,
+                                   "last_contact":  1
+                               },
+                               {
+                                   "name":  "datanode3:9866",
+                                   "status":  "In Service",
+                                   "blocks":  2202,
+                                   "used_bytes":  285286400,
+                                   "last_contact":  2
+                               },
+                               {
+                                   "name":  "datanode1:9866",
+                                   "status":  "In Service",
+                                   "blocks":  2132,
+                                   "used_bytes":  307097600,
+                                   "last_contact":  0
+                               }
+                           ]
+             },
+    "mongodb":  {
+                    "status":  "reachable",
+                    "router_reachable":  true,
+                    "registered_shards":  2,
+                    "expected_shards":  2,
+                    "shards":  [
+                                   {
+                                       "id":  "shard1",
+                                       "host":  "shard1/mongo-shard1:27018"
+                                   },
+                                   {
+                                       "id":  "shard2",
+                                       "host":  "shard2/mongo-shard2:27018"
+                                   }
+                               ]
+                }
+}

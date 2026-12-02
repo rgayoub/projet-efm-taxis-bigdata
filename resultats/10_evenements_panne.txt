@@ -1,0 +1,4 @@
+C:\Users\lenovo\Projets\projet-efm-taxis-bigdata\resultats\10_panne.log:1955:[EXPERIENCE] 2026-12-01T23:34:02.604638+00:00 | FIT_START
+C:\Users\lenovo\Projets\projet-efm-taxis-bigdata\resultats\10_panne.log:2369:26/12/01 23:34:21 ERROR TaskSchedulerImpl: Lost executor 0 on 172.20.0.10: worker lost: 172.20.0.10:46721 got disassociated
+C:\Users\lenovo\Projets\projet-efm-taxis-bigdata\resultats\10_panne.log:2373:26/12/01 23:34:21 INFO DAGScheduler: Executor lost: 0 (epoch 6)
+C:\Users\lenovo\Projets\projet-efm-taxis-bigdata\resultats\10_panne.log:9216:[EXPERIENCE] 2026-12-01T23:36:50.486664+00:00 | FIT_END

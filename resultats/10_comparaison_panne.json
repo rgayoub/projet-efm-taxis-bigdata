@@ -1,0 +1,98 @@
+{
+    "experience": "Tolerance aux pannes Spark",
+    "date_execution_utc": "2026-12-01T23:44:45.815463+00:00",
+    "statut": "PASS",
+    "controles": {
+        "execution_normale_reussie": true,
+        "execution_avec_panne_reussie": true,
+        "injection_pendant_entrainement": true,
+        "arret_brutal_confirme": true,
+        "perte_executor_detectee": true,
+        "memes_volumes": true,
+        "memes_hyperparametres": true,
+        "memes_features": true,
+        "meme_nombre_predictions": true,
+        "mae_validation_stable": true,
+        "mae_test_stable": true
+    },
+    "nombre_controles": 11,
+    "controles_reussis": 11,
+    "injection_apres_debut_fit_s": 16.029,
+    "fit_apres_arret_confirme_s": 146.976,
+    "variation_mae_pct": 0.0,
+    "variation_duree_fit_pct": -2.1841,
+    "execution_normale": {
+        "mode": "normal",
+        "statut": "SUCCESS",
+        "application_id": "app-20261201230250-0007",
+        "spark_master": "spark://spark-master:7077",
+        "spark_version": "4.2.0",
+        "debut_fit_utc": "2026-12-01T23:05:45.876491+00:00",
+        "fin_fit_utc": "2026-12-01T23:08:37.482221+00:00",
+        "duree_fit_s": 171.6599,
+        "duree_totale_s": 375.0648,
+        "train": 334536,
+        "validation": 94680,
+        "test": 100992,
+        "nombre_predictions": 100992,
+        "hyperparametres": {
+            "numTrees": 20,
+            "maxDepth": 6,
+            "seed": 42
+        },
+        "features": [
+            "zone_id",
+            "heure_jour",
+            "jour_semaine",
+            "est_weekend",
+            "lag_1h",
+            "lag_2h",
+            "lag_24h",
+            "lag_168h"
+        ],
+        "mae_validation": 4.346698,
+        "mae_test_rf": 4.344297,
+        "mae_test_naive_moy": 5.785581,
+        "mae_test_naive_24h": 5.822352
+    },
+    "execution_avec_panne": {
+        "mode": "panne",
+        "statut": "SUCCESS",
+        "application_id": "app-20261201233152-0009",
+        "spark_master": "spark://spark-master:7077",
+        "spark_version": "4.2.0",
+        "debut_fit_utc": "2026-12-01T23:34:02.604609+00:00",
+        "fin_fit_utc": "2026-12-01T23:36:50.486155+00:00",
+        "duree_fit_s": 167.9107,
+        "duree_totale_s": 313.806,
+        "train": 334536,
+        "validation": 94680,
+        "test": 100992,
+        "nombre_predictions": 100992,
+        "hyperparametres": {
+            "numTrees": 20,
+            "maxDepth": 6,
+            "seed": 42
+        },
+        "features": [
+            "zone_id",
+            "heure_jour",
+            "jour_semaine",
+            "est_weekend",
+            "lag_1h",
+            "lag_2h",
+            "lag_24h",
+            "lag_168h"
+        ],
+        "mae_validation": 4.346698,
+        "mae_test_rf": 4.344297,
+        "mae_test_naive_moy": 5.785581,
+        "mae_test_naive_24h": 5.822352
+    },
+    "limites": [
+        "Une seule execution valide par scenario",
+        "Cluster conteneurise sur une seule machine physique",
+        "Nombre exact de taches recalculees non mesure",
+        "Egalite des metriques a la precision enregistree"
+    ]
+}

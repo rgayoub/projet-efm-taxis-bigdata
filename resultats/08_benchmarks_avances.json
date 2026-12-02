@@ -1,0 +1,210 @@
+{
+    "configuration": {
+        "date_execution_utc": "2026-12-01T22:27:08.640723+00:00",
+        "spark_version": "4.2.0",
+        "spark_master": "spark://spark-master:7077",
+        "application_id": "app-20261201222648-0002",
+        "parallelisme": 4,
+        "executor_memory": "768m",
+        "shuffle_partitions": "200",
+        "adaptive_execution": "true",
+        "timezone_spark": "Etc/UTC",
+        "essais_par_experience": 3,
+        "echauffement": 1,
+        "cache_spark": "vide avant chaque experience",
+        "cache_systeme": "non purge, potentiellement chaud",
+        "machine": "Docker Desktop / WSL2"
+    },
+    "benchmarks": [
+        {
+            "categorie": "Scalabilite",
+            "experience": "Parquet - 1 mois",
+            "nombre_lignes": 2915314,
+            "essai_1_s": 3.8767,
+            "essai_2_s": 2.2918,
+            "essai_3_s": 3.1536,
+            "mediane_s": 3.1536,
+            "moyenne_s": 3.1073,
+            "ecart_type_s": 0.7935,
+            "debit_lignes_s": 924448.47
+        },
+        {
+            "categorie": "Scalabilite",
+            "experience": "Parquet - 2 mois",
+            "nombre_lignes": 5871243,
+            "essai_1_s": 3.0918,
+            "essai_2_s": 2.3552,
+            "essai_3_s": 3.7966,
+            "mediane_s": 3.0918,
+            "moyenne_s": 3.0812,
+            "ecart_type_s": 0.7208,
+            "debit_lignes_s": 1898971.3
+        },
+        {
+            "categorie": "Scalabilite",
+            "experience": "Parquet - 3 mois",
+            "nombre_lignes": 9381928,
+            "essai_1_s": 4.0531,
+            "essai_2_s": 2.8309,
+            "essai_3_s": 3.3505,
+            "mediane_s": 3.3505,
+            "moyenne_s": 3.4115,
+            "ecart_type_s": 0.6134,
+            "debit_lignes_s": 2800178.37
+        },
+        {
+            "categorie": "Formats",
+            "experience": "CSV avec schema explicite",
+            "nombre_lignes": 2915314,
+            "essai_1_s": 3.6471,
+            "essai_2_s": 4.0394,
+            "essai_3_s": 3.8988,
+            "mediane_s": 3.8988,
+            "moyenne_s": 3.8618,
+            "ecart_type_s": 0.1987,
+            "debit_lignes_s": 747748.89
+        },
+        {
+            "categorie": "Formats",
+            "experience": "Parquet sans partitionnement date",
+            "nombre_lignes": 2915314,
+            "essai_1_s": 1.9783,
+            "essai_2_s": 1.4642,
+            "essai_3_s": 0.8687,
+            "mediane_s": 1.4642,
+            "moyenne_s": 1.4371,
+            "ecart_type_s": 0.5553,
+            "debit_lignes_s": 1991019.13
+        },
+        {
+            "categorie": "Partition pruning",
+            "experience": "15 janvier - Parquet non partitionne",
+            "nombre_lignes": 75752,
+            "essai_1_s": 0.5398,
+            "essai_2_s": 0.4283,
+            "essai_3_s": 0.4571,
+            "mediane_s": 0.4571,
+            "moyenne_s": 0.4751,
+            "ecart_type_s": 0.0579,
+            "debit_lignes_s": 165740.65
+        },
+        {
+            "categorie": "Partition pruning",
+            "experience": "15 janvier - Parquet partitionne",
+            "nombre_lignes": 75752,
+            "essai_1_s": 0.3972,
+            "essai_2_s": 0.5242,
+            "essai_3_s": 0.8104,
+            "mediane_s": 0.5242,
+            "moyenne_s": 0.5773,
+            "ecart_type_s": 0.2117,
+            "debit_lignes_s": 144520.66
+        }
+    ],
+    "scalabilite": [
+        {
+            "periode": "1 mois",
+            "volume": 2915314,
+            "mediane_s": 3.1536
+        },
+        {
+            "periode": "2 mois",
+            "volume": 5871243,
+            "mediane_s": 3.0918
+        },
+        {
+            "periode": "3 mois",
+            "volume": 9381928,
+            "mediane_s": 3.3505
+        }
+    ],
+    "stockage": [
+        {
+            "dataset": "Janvier CSV",
+            "chemin": "/tmp_bench/validation_avancee/janvier_csv",
+            "taille_octets": 116158340,
+            "taille_mio": 110.7772,
+            "espace_hdfs_mio": 221.5545,
+            "nombre_fichiers_donnees": 8,
+            "nombre_dossiers": 1,
+            "petits_fichiers_moins_1_mio": 0,
+            "taille_moyenne_kio": 14179.48
+        },
+        {
+            "dataset": "Janvier Parquet",
+            "chemin": "/tmp_bench/validation_avancee/janvier_parquet",
+            "taille_octets": 3035609,
+            "taille_mio": 2.895,
+            "espace_hdfs_mio": 5.79,
+            "nombre_fichiers_donnees": 8,
+            "nombre_dossiers": 1,
+            "petits_fichiers_moins_1_mio": 8,
+            "taille_moyenne_kio": 370.56
+        },
+        {
+            "dataset": "Janvier partitionne par date",
+            "chemin": "/tmp_bench/validation_avancee/janvier_partitionne",
+            "taille_octets": 2320167,
+            "taille_mio": 2.2127,
+            "espace_hdfs_mio": 4.4254,
+            "nombre_fichiers_donnees": 248,
+            "nombre_dossiers": 32,
+            "petits_fichiers_moins_1_mio": 248,
+            "taille_moyenne_kio": 9.14
+        },
+        {
+            "dataset": "Trajets propres - partition date",
+            "chemin": "/propre/taxis_trajets",
+            "taille_octets": 10045875,
+            "taille_mio": 9.5805,
+            "espace_hdfs_mio": 19.161,
+            "nombre_fichiers_donnees": 176,
+            "nombre_dossiers": 92,
+            "petits_fichiers_moins_1_mio": 176,
+            "taille_moyenne_kio": 55.74
+        },
+        {
+            "dataset": "Grille zone heure",
+            "chemin": "/propre/grille_zone_heure",
+            "taille_octets": 2495918,
+            "taille_mio": 2.3803,
+            "espace_hdfs_mio": 4.7606,
+            "nombre_fichiers_donnees": 364,
+            "nombre_dossiers": 92,
+            "petits_fichiers_moins_1_mio": 364,
+            "taille_moyenne_kio": 6.7
+        },
+        {
+            "dataset": "Predictions MLlib",
+            "chemin": "/propre/predictions_test",
+            "taille_octets": 479840,
+            "taille_mio": 0.4576,
+            "espace_hdfs_mio": 0.9152,
+            "nombre_fichiers_donnees": 64,
+            "nombre_dossiers": 17,
+            "petits_fichiers_moins_1_mio": 64,
+            "taille_moyenne_kio": 7.32
+        },
+        {
+            "dataset": "7 jours - surpartitionnement date et zone",
+            "chemin": "/tmp_bench/trop_partitions",
+            "taille_octets": 1385133,
+            "taille_mio": 1.321,
+            "espace_hdfs_mio": 2.6419,
+            "nombre_fichiers_donnees": 2426,
+            "nombre_dossiers": 1553,
+            "petits_fichiers_moins_1_mio": 2426,
+            "taille_moyenne_kio": 0.56
+        }
+    ],
+    "comparaison_formats": {
+        "acceleration_parquet": 2.6627,
+        "reduction_temps_pct": 62.44,
+        "reduction_stockage_pct": 97.39
+    },
+    "partition_pruning": {
+        "acceleration": 0.872,
+        "reduction_temps_pct": -14.68
+    },
+    "duree_totale_s": 212.29
+}

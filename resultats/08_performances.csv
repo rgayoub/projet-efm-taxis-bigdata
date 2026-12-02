@@ -1,0 +1,8 @@
+﻿categorie;experience;nombre_lignes;essai_1_s;essai_2_s;essai_3_s;mediane_s;moyenne_s;ecart_type_s;debit_lignes_s
+Scalabilite;Parquet - 1 mois;2915314;3.8767;2.2918;3.1536;3.1536;3.1073;0.7935;924448.47
+Scalabilite;Parquet - 2 mois;5871243;3.0918;2.3552;3.7966;3.0918;3.0812;0.7208;1898971.3
+Scalabilite;Parquet - 3 mois;9381928;4.0531;2.8309;3.3505;3.3505;3.4115;0.6134;2800178.37
+Formats;CSV avec schema explicite;2915314;3.6471;4.0394;3.8988;3.8988;3.8618;0.1987;747748.89
+Formats;Parquet sans partitionnement date;2915314;1.9783;1.4642;0.8687;1.4642;1.4371;0.5553;1991019.13
+Partition pruning;15 janvier - Parquet non partitionne;75752;0.5398;0.4283;0.4571;0.4571;0.4751;0.0579;165740.65
+Partition pruning;15 janvier - Parquet partitionne;75752;0.3972;0.5242;0.8104;0.5242;0.5773;0.2117;144520.66
