@@ -4,3 +4,31 @@ donnees/*
 
 donnees/*.parquet
 donnees/*.csv
+
+# Configuration locale
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Rapports intermediaires
+travail/validation_qualite.json
+travail/08_benchmarks_avances.json
+travail/08_performances.csv
+travail/08_stockage.csv
+travail/10_normal.json
+travail/10_panne.json
+
+# Logs experimentaux volumineux
+resultats/10_normal.log
+resultats/10_panne.log
+resultats/*essai*.log
+
+# Executions automatiques
+resultats/executions/
+
+# Editeurs
+.vscode/
+.idea/

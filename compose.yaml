@@ -173,14 +173,14 @@ services:
     command: ["/usr/local/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker",
               "spark://spark-master:7077", "--cores", "2", "--memory", "1g",
               "--work-dir", "/tmp/spark-work"]
-    ports: ["8081:8081"]
+    ports: ["${SPARK_WORKER1_PORT:-8083}:8081"]
   spark-worker2:
     <<: *worker
     hostname: spark-worker2
     command: ["/usr/local/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker",
               "spark://spark-master:7077", "--cores", "2", "--memory", "1g",
               "--work-dir", "/tmp/spark-work"]
-    ports: ["8082:8081"]
+    ports: ["${SPARK_WORKER2_PORT:-8082}:8081"]
 
   jupyter:
     <<: *spark
