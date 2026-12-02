@@ -1,5 +1,4 @@
-
-param(
+﻿param(
     [ValidateSet("demo", "full", "validation")]
     [string]$Mode = "demo",
 
@@ -318,11 +317,16 @@ try {
     if ($Mode -in @("full", "validation")) {
 
         Etape "07 - Validation qualite" {
+            $Qualite = "travail/validation_qualite.json"
+            Remove-Item $Qualite -ErrorAction SilentlyContinue
             Lancer-Spark "07_validation_qualite.py"
-
-            Copy-Item `
-                "travail/validation_qualite.json" `
-                $Dossier
+            if (!(Test-Path $Qualite)) { throw "Rapport qualite absent" }
+            Copy-Item $Qualite $Dossier
+            $Q = Get-Content $Qualite -Raw -Encoding UTF8 | ConvertFrom-Json
+            if ($Q.nombre_controles -ne 22 -or $Q.controles_reussis -ne 22 -or $null -eq $Q.controles_echoues -or $Q.controles_echoues -ne 0) {
+                throw "Validation qualite incomplete ou en echec"
+            }
+            Journaliser "QUALITE | 22/22 controles reussis"
         }
     }
 
@@ -339,40 +343,47 @@ try {
 
     if ($Mode -in @("demo", "full")) {
 
-        Etape "06 - Dashboard" {
-            Executer "python" @("-c", "import pymongo")
-
-            $DejaActif = $false
-
-            try {
-                $Reponse = Invoke-WebRequest `
-                    -Uri "http://127.0.0.1:8500" `
-                    -UseBasicParsing `
-                    -TimeoutSec 5
-
-                $DejaActif = ($Reponse.StatusCode -eq 200)
+        Etape "12 - TaxiPulse NYC" {
+            Executer "python" @("-c", "import pymongo, fastapi, uvicorn")
+            foreach ($Fichier in @("dashboard/app.py", "dashboard/static/index.html", "dashboard/static/data/taxi_zones.geojson", "donnees/taxi_zone_lookup.csv")) {
+                if (!(Test-Path $Fichier)) { throw "Fichier absent : $Fichier" }
             }
-            catch {}
-
+            $Base = "http://127.0.0.1:8501"
+            $DejaActif = $false
+            try {
+                $O = Invoke-RestMethod "$Base/openapi.json" -TimeoutSec 5
+                $DejaActif = ($O.info.title -eq "TaxiPulse NYC API")
+                if (!$DejaActif) { throw "Port 8501 occupe par une autre application" }
+            }
+            catch {
+                if (Get-NetTCPConnection -LocalPort 8501 -State Listen -ErrorAction SilentlyContinue) {
+                    throw "Port 8501 occupe ou API TaxiPulse non identifiable"
+                }
+            }
             if (!$DejaActif) {
-                Start-Process `
-                    -FilePath "python" `
-                    -ArgumentList "travail/06_dashboard_demo.py" `
+                Start-Process -FilePath "python" `
+                    -ArgumentList @("-m", "uvicorn", "dashboard.app:app", "--host", "127.0.0.1", "--port", "8501") `
                     -WorkingDirectory $PSScriptRoot `
                     -RedirectStandardOutput (Join-Path $Dossier "dashboard_stdout.log") `
                     -RedirectStandardError (Join-Path $Dossier "dashboard_stderr.log")
             }
-
-            Attendre "Dashboard" {
-                $R = Invoke-WebRequest `
-                    -Uri "http://127.0.0.1:8500" `
-                    -UseBasicParsing `
-                    -TimeoutSec 5
-
-                return ($R.StatusCode -eq 200)
+            Attendre "TaxiPulse API" {
+                $O = Invoke-RestMethod "$Base/openapi.json" -TimeoutSec 5
+                return ($O.info.title -eq "TaxiPulse NYC API")
             } -Timeout 60
-
-            Start-Process "http://127.0.0.1:8500"
+            $Overview = Invoke-RestMethod "$Base/api/overview" -TimeoutSec 30
+            $Pred = Invoke-RestMethod "$Base/api/predictions?zone_id=79&start=2024-03-18&days=2" -TimeoutSec 30
+            $Cluster = Invoke-RestMethod "$Base/api/cluster" -TimeoutSec 45
+            $Page = Invoke-WebRequest "$Base/" -UseBasicParsing -TimeoutSec 15
+            if ($Overview.stored_predictions -ne 100992 -or $Pred.count -ne 48 -or $Pred.expected_count -ne 48 -or $Page.Content -notmatch "TaxiPulse") {
+                throw "TaxiPulse : donnees ou interface invalides"
+            }
+            if ($Cluster.spark.status -ne "healthy" -or $Cluster.hdfs.status -ne "healthy" -or $Cluster.mongodb.status -ne "reachable") {
+                throw "TaxiPulse : monitoring incomplet"
+            }
+            $Cluster | ConvertTo-Json -Depth 15 | Set-Content (Join-Path $Dossier "cluster_monitoring.json") -Encoding UTF8
+            Journaliser "TaxiPulse | 100992 predictions | 48/48 heures | monitoring OK"
+            Start-Process $Base
         }
     }
 }
