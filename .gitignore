@@ -32,3 +32,7 @@ resultats/executions/
 # Editeurs
 .vscode/
 .idea/
+# TaxiPulse - anciennes versions et cache
+dashboard/static/index.v*.html
+__pycache__/
+*.pyc
